@@ -1,0 +1,90 @@
+[
+    {
+        "user_id": 2132,
+        "username": "mich21",
+        "address": {
+            "country": "UK",
+            "city": "Cambridge",
+            "street": "New Pale",
+            "house": "37",
+            "postal_code": 21544
+        },
+        "items": [
+            {
+                "item": {
+                    "name": "BoomBox",
+                    "price": 30
+                },
+                "quantity": 12
+            },
+            {
+                "item": {
+                    "name": "Arion",
+                    "price": 300
+                },
+                "quantity": 12
+            },
+            {
+                "item": {
+                    "name": "LG",
+                    "price": 80
+                },
+                "quantity": 12
+            }
+        ]
+    },
+    {
+        "user_id": 1146,
+        "username": "JaksonJ1",
+        "address": {
+            "country": "USA",
+            "city": "Denver",
+            "street": "East Street 1",
+            "house": "67",
+            "postal_code": 45531
+        },
+        "items": [
+            {
+                "item": {
+                    "name": "Iphone X",
+                    "price": 100
+                },
+                "quantity": 1
+            },
+            {
+                "item": {
+                    "name": "BoomBox",
+                    "price": 30
+                },
+                "quantity": 1
+            }
+        ]
+    },
+    {
+        "user_id": 8724,
+        "username": "MykolaUA",
+        "address": {
+            "country": "Ukraine",
+            "city": "Kyiv",
+            "street": "Kontraktova Plosha",
+            "house": "M21",
+            "postal_code": 20812
+        },
+        "items": [
+            {
+                "item": {
+                    "name": "Asus",
+                    "price": 250
+                },
+                "quantity": 2
+            },
+            {
+                "item": {
+                    "name": "Elytra",
+                    "price": 40
+                },
+                "quantity": 1
+            }
+        ]
+    }
+]
